@@ -27,7 +27,7 @@ if prize1 == "gold":
     else:
         print("you are the 3rd place sry only first two places are qualified for the olympics")
 else:
-    print("you are not qualified for the next match keep practicing")
+    print("invalid prize! please enter silver or bronze")
     
     
     
