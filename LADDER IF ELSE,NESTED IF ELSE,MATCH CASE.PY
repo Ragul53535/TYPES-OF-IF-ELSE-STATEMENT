@@ -17,10 +17,12 @@ else:
     
 #nested if else:
 
-prize = (input("enter your prize:"))
-if prize == "gold":
+prize1 = (input("enter your prize:"))
+if prize1 == "gold":
     print("your are the winner of the match")
-    if prize == "silver":
+    
+    prize2 = (input("enter your prize:"))
+    if prize2 == "silver":
         print("you are the runner up of the match")
     else:
         print("you are the 3rd place sry only first two places are qualified for the olympics")
